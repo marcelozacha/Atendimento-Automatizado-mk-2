@@ -92,7 +92,7 @@ Acesse `[http://127.0.0.1:8000](http://127.0.0.1:8000)` no navegador para:
 ```bash
 uv run python main.py
 ```
-uvicorn api:app --reload --reload-exclude "*.sqlite*" --reload-exclude "chroma_tickets_db/*"
+uvicorn api:app --reload
 
 ---
 
@@ -252,3 +252,19 @@ flowchart TD
     SORT --> CUT["Seleciona TOP_K_RERANK (ex: top 3)"]
     CUT --> OUT["documentos_recuperados: list[str]<br/>Entregue ao Agente / Estado"]
 ```
+
+<br>
+<br>
+
+# Telas
+
+## Enviando Ticket de Teste
+
+![alt text](image.png)
+
+
+## Fila de tickets
+
+![alt text](image-1.png)
+
+
