@@ -104,3 +104,4 @@ Thumbs.db
 *.log
 *.db
 *.sqlite*
+chroma_tickets_db/
