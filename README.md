@@ -263,8 +263,6 @@ flowchart TD
 ![alt text](image.png)
 
 
-## Fila de tickets
+## Fila de tickets com sugestão de preenchimento e permite alterar
 
-![alt text](image-1.png)
-
-
+![alt text](image-2.png)
